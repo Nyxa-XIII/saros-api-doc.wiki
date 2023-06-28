@@ -10,7 +10,7 @@ From there you can message him directly and use the commands outlined below.
 
 ## Bot commands
 
-* ### [Task Commands](https://github.com/Nyxa-XIII/saros-api-doc/wiki/tasks)
+* ### [Task Commands](/Nyxa-XIII/saros-api-doc/wiki/Task-Module)
   asdsadasd
 * ### [Event Commands](https://github.com/Nyxa-XIII/saros-api-doc/wiki/events)
   sadsadsadasd  
