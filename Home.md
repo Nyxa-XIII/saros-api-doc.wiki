@@ -12,7 +12,7 @@ From there you can message him directly and use the commands outlined below.
 
 * ### [Task Commands](/Nyxa-XIII/saros-api-doc/wiki/1.-Task-Module)
   asdsadasd
-* ### [Event Commands](/Nyxa-XIII/saros-api-doc/wiki/1.-Event-Module)
+* ### [Event Commands](/Nyxa-XIII/saros-api-doc/wiki/2.-Event-Module)
   sadsadsadasd  
 
 #
